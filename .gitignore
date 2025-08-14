@@ -1,0 +1,24 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Python-specific files
+__pycache__/
+*.pyc
+
+# IDE-specific files (e.g., VS Code)
+.vscode/
+
+# MediaPipe/TensorFlow specific warnings cache
+*.log
+
+# Machine learning specific files
+# Trained models (can be large)
+models/hand_gesture_model.pkl
+
+# Data cache files
+models/landmark_cache.pkl
+
+# Operating System files
+.DS_Store
+Thumbs.db
